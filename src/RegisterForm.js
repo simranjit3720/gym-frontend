@@ -19,8 +19,9 @@ export default function RegisterForm() {
         body: JSON.stringify(form)
       });
       const data = await res.json();
+      console.log(data)
       if (data.success) {
-        alert('Registered: ' + data.customer.name);
+        alert('Registered: ' + data.message);
         // reset or redirect
       } else {
         alert('Error: ' + JSON.stringify(data));
